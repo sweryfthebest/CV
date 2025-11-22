@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NwRz | Programlama Portfolyosu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="interactive-background"></canvas>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">NwRz</a>
+            <div class="nav-links">
+                <a href="#home">Ana Sayfa</a>
+                <a href="#projects">Projeler</a>
+                <a href="#contact">İletişim</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content-wrapper">
+
+        <section id="home" class="section glass-box">
+            <div class="section-header">
+                <h2>Merhaba, Ben NwRz 👋</h2>
+            </div>
+            <p>13 yaşındayım ve PHP, JavaScript, Python ile web ve oyun geliştirme tutkusuna sahibim. Unity ile 2D/3D projeler geliştirmekteyim. İşte yaptığım işler...</p>
+
+            <div class="skills-grid">
+                <div class="skill-card">PHP / JS / Python</div>
+                <div class="skill-card">Unity 2D & 3D</div>
+                <div class="skill-card">Web Geliştirme</div>
+                <div class="skill-card">Oyun Tasarımı</div>
+            </div>
+        </section>
+
+        <section id="projects" class="section glass-box">
+            <div class="section-header">
+                <h2>🎮 Projelerim</h2>
+            </div>
+            <div class="project-grid">
+                
+                <article class="project-card">
+                    <h3>2D Platformer Oyun</h3>
+                    <p>Unity ile geliştirilmiş, C# tabanlı hızlı ve akıcı bir demo.</p>
+                    <div class="tags"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">2D</span></div>
+                
+                </article>
+
+                <article class="project-card">
+                    <h3>3D Platformer Oyun</h3>
+                    <p>Unity ile geliştirilmiş, C# tabanlı Online Olarak Çalışma Yaptığım Runner Oyun.</p>
+                    <div class="tags"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">3D</span></div>
+                
+                </article>
+
+
+                <article class="project-card">
+                    <h3>İş Deneyimim</h3>
+                    <p>VDS Hizmeti Sunan Bir Hosting Ve Online SüperMarket</p>
+                    <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Web</span></div>
+                </article>
+                
+                </div>
+        </section>
+
+        <section id="contact" class="section glass-box">
+            <div class="section-header">
+                <h2>📧 İletişim</h2>
+            </div>
+            
+            <p>Bir proje teklifiniz veya sorunuz mu var? Aşağıdaki bilgilerden bana ulaşabilirsiniz.</p>
+            
+            <div class="contact-info">
+                <p><strong>E-posta:</strong> sweryfsthebest@gmail.com</p>
+                <p><strong>GitHub:</strong> /sweryfthebest</p>
+            </div>
+            
+            <form class="contact-form-demo">
+                <h3>Örnek İletişim Formu (Demo)</h3>
+                <input type="text" placeholder="Adınız / Takma Adınız">
+                <textarea placeholder="Mesajınız..."></textarea>
+                <button type="submit" disabled>Gönder (Lütfen e-posta kullanın)</button>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
